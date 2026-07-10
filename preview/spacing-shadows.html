@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Elevation / Shadows</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 48px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 40px; max-width: 62ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 40px; }
+  .card { background: var(--surface); border-radius: var(--radius-lg); height: 130px; padding: 18px;
+    display: grid; align-content: end; }
+  .lab { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; color: var(--accent-strong); }
+  .desc { font-size: 12px; color: var(--muted); margin-top: 4px; }
+</style>
+</head>
+<body>
+  <h1>Elevation</h1>
+  <p class="sub">Green-tinted shadows keep elevation on-brand. Used sparingly — flat cards with hairline borders are the default; shadow signals interactivity or overlay.</p>
+  <div class="grid">
+    <div class="card" style="box-shadow:var(--shadow-sm)"><span class="lab">--shadow-sm</span><span class="desc">Resting card / hairline</span></div>
+    <div class="card" style="box-shadow:var(--shadow-md)"><span class="lab">--shadow-md</span><span class="desc">Hover / raised panel</span></div>
+    <div class="card" style="box-shadow:var(--shadow-lg)"><span class="lab">--shadow-lg</span><span class="desc">Modal / sheet / popover</span></div>
+  </div>
+</body>
+</html>

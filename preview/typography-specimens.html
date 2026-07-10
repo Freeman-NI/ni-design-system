@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Typography Specimens</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 40px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 24px; max-width: 68ch; font-size: 15px; line-height: 1.5; }
+
+  .note { display: flex; gap: 12px; align-items: flex-start; max-width: 68ch;
+    background: var(--surface-alt); border: 1px solid var(--border); border-radius: var(--radius-md);
+    padding: 14px 16px; margin: 0 0 36px; font-size: 13px; line-height: 1.5; color: var(--accent-strong); }
+  .note code { font-family: var(--font-mono); font-size: 12px; }
+
+  .spec { border-top: 1px solid var(--border); padding: 26px 0; }
+  .label { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: .1em;
+    color: var(--accent-strong); margin-bottom: 14px; display: flex; align-items: center; gap: 12px; }
+  .status { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase;
+    padding: 3px 9px; border-radius: 999px; border: 1px solid currentColor; }
+  .status[data-state="loaded"] { color: var(--success); }
+  .status[data-state="fallback"] { color: var(--muted); }
+  .stack { font-size: 12px; color: var(--muted); font-family: var(--font-mono); margin-top: 12px; }
+  .quote { border-left: 3px solid var(--accent-strong); padding-left: 20px; color: var(--accent-strong); }
+
+  .ladder { display: grid; gap: 6px; }
+  .ladder .row { display: grid; grid-template-columns: 92px 1fr; align-items: baseline; gap: 20px; }
+  .ladder .wname { font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+    text-transform: uppercase; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+  <h1>Typography Specimens</h1>
+  <p class="sub">NI brand faces: Financier Display (headers), Founders Grotesk (body), Space Mono (data/labels), Noto Sans (quotes). Financier &amp; Founders are bound from <code style="font-family:var(--font-mono);font-size:13px">fonts/*.otf</code>; Space Mono, Noto Sans and the Inter fallback load from Google Fonts.</p>
+
+  <div class="note">
+    <span>⚠</span>
+    <div>The Financier &amp; Founders files currently shipped are Klim <strong>trial ("Test")</strong> cuts for internal review. To install a licensed cut, drop OTF/WOFF2 files into <code>fonts/</code> using the canonical names (<code>FinancierDisplay-Regular.otf</code>, <code>FoundersGrotesk-Regular.otf</code>, …) — it's a drop-in replace, no CSS edits. Each specimen below shows a live <strong>loaded / fallback</strong> badge so you can confirm the real face is rendering.</div>
+  </div>
+
+  <div class="spec">
+    <div class="label">Display · Financier Display <span class="status" data-font="Financier Display">checking…</span></div>
+    <div style="font-family:var(--font-display); font-weight:600; font-size:64px; line-height:1.05; letter-spacing:-0.02em; color:var(--fg-strong)">Engineer Ambitiously</div>
+    <div class="stack">--font-display · clamp(40px, 6vw, 88px) · weight 600</div>
+  </div>
+
+  <div class="spec">
+    <div class="label">Weight ladder · Financier Display</div>
+    <div class="ladder" style="font-family:var(--font-display); font-size:30px; line-height:1.2; color:var(--fg-strong)">
+      <div class="row"><span class="wname">400 Regular</span><span style="font-weight:400">The expert connector</span></div>
+      <div class="row"><span class="wname">500 Medium</span><span style="font-weight:500">The expert connector</span></div>
+      <div class="row"><span class="wname">600 Semibold</span><span style="font-weight:600">The expert connector</span></div>
+    </div>
+    <div class="stack">bound weights: 400 · 500 · 600</div>
+  </div>
+
+  <div class="spec">
+    <div class="label">Body · Founders Grotesk <span class="status" data-font="Founders Grotesk">checking…</span></div>
+    <p style="max-width:60ch; font-size:17px; line-height:1.5; margin:0">NI bridges humans and technology, engineering and business, hardware and software — helping engineers realize their ideas across PXI systems, LabVIEW, DIAdem, and TestStand. Body copy stays sentence case with relaxed leading.</p>
+    <div class="stack">--font-body · 17px / 1.5 · weight 400</div>
+  </div>
+
+  <div class="spec">
+    <div class="label">Weight ladder · Founders Grotesk</div>
+    <div class="ladder" style="font-family:var(--font-body); font-size:22px; line-height:1.25; color:var(--fg-strong)">
+      <div class="row"><span class="wname">400 Regular</span><span style="font-weight:400">Test &amp; measurement, realized</span></div>
+      <div class="row"><span class="wname">500 Medium</span><span style="font-weight:500">Test &amp; measurement, realized</span></div>
+      <div class="row"><span class="wname">600 Semibold</span><span style="font-weight:600">Test &amp; measurement, realized</span></div>
+      <div class="row"><span class="wname">700 Bold</span><span style="font-weight:700">Test &amp; measurement, realized</span></div>
+    </div>
+    <div class="stack">bound weights: 400 · 500 · 600 · 700</div>
+  </div>
+
+  <div class="spec">
+    <div class="label">Data / labels · Space Mono</div>
+    <div class="ni-mono" style="font-size:16px">PXIE-5164 · 14 BIT · 1 GS/S · CH 00–07</div>
+    <div class="ni-mono" style="font-size:13px; margin-top:8px; color:var(--muted)">FIG 01 — ACQUISITION · TABULAR-NUMS 1234567890</div>
+    <div class="stack">--font-mono · UPPERCASE · tabular-nums</div>
+  </div>
+
+  <div class="spec">
+    <div class="label">Quote · Noto Sans / Financier + dark-green rule</div>
+    <blockquote class="quote" style="font-family:var(--font-quote); font-size:22px; margin:0; line-height:1.4">“We measure what matters, then connect it to what's next.”
+      <div style="font-family:var(--font-mono); font-size:12px; text-transform:uppercase; margin-top:14px; color:var(--muted)">A. Engineer — Principal Systems Architect</div>
+    </blockquote>
+  </div>
+
+  <script>
+    // Live per-face load check: mark each brand face loaded vs. falling back.
+    function paintStatus() {
+      document.querySelectorAll('.status[data-font]').forEach(function (el) {
+        var fam = el.getAttribute('data-font');
+        var loaded = false;
+        try { loaded = document.fonts.check('24px "' + fam + '"'); } catch (_) {}
+        el.textContent = loaded ? 'loaded' : 'fallback';
+        el.setAttribute('data-state', loaded ? 'loaded' : 'fallback');
+      });
+    }
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(paintStatus);
+      setTimeout(paintStatus, 1200);
+    } else {
+      paintStatus();
+    }
+  </script>
+</body>
+</html>

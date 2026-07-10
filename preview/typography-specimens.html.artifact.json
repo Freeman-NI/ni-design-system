@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "preview/typography-specimens.html",
+  "entry": "preview/typography-specimens.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-07-07T03:58:20.362Z",
+  "updatedAt": "2026-07-07T03:58:20.362Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

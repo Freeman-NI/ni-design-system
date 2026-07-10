@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Light Theme Roles</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 40px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+  .rows { display: grid; gap: 10px; max-width: 640px; }
+  .row { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 16px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 16px; }
+  .dot { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--border); }
+  .var { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; color: var(--muted); }
+  .demo { margin-top: 36px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+    padding: 28px; box-shadow: var(--shadow-md); max-width: 640px; }
+  .demo h2 { font-family: var(--font-display); margin: 0 0 8px; }
+  .demo .alt { background: var(--surface-alt); border-radius: var(--radius-md); padding: 16px; margin-top: 16px; }
+</style>
+</head>
+<body>
+  <h1>Light Theme — Semantic Roles</h1>
+  <p class="sub">Default web surface: NI Off-White page, white cards, NI Green accent, Charcoal text.</p>
+  <div class="rows">
+    <div class="row"><div class="dot" style="background:var(--bg)"></div><div>Page background</div><div class="var">--bg</div></div>
+    <div class="row"><div class="dot" style="background:var(--surface)"></div><div>Card surface</div><div class="var">--surface</div></div>
+    <div class="row"><div class="dot" style="background:var(--surface-alt)"></div><div>Alt / grouped panel</div><div class="var">--surface-alt</div></div>
+    <div class="row"><div class="dot" style="background:var(--fg)"></div><div>Body text</div><div class="var">--fg</div></div>
+    <div class="row"><div class="dot" style="background:var(--accent)"></div><div>Accent / actions</div><div class="var">--accent</div></div>
+    <div class="row"><div class="dot" style="background:var(--accent-strong)"></div><div>Strong accent / headings</div><div class="var">--accent-strong</div></div>
+    <div class="row"><div class="dot" style="background:var(--border)"></div><div>Borders</div><div class="var">--border</div></div>
+  </div>
+  <div class="demo">
+    <h2>Engineer Ambitiously</h2>
+    <p class="ni-body">Applied light surface — white card on an off-white page, NI Green primary action, pale-green grouped panel.</p>
+    <button class="ni-btn ni-btn--primary">Get started</button>
+    <div class="alt"><span class="ni-mono">Pale green panel · --surface-alt</span></div>
+  </div>
+</body>
+</html>

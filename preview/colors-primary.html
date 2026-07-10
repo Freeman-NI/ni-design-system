@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Primary Palette</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 40px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  .sw { border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; background: var(--surface); }
+  .chip { height: 110px; }
+  .meta { padding: 12px 14px; }
+  .name { font-weight: 600; font-size: 15px; }
+  .hex { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
+  .role { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+  .tag { font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: .08em;
+    background: var(--surface-alt); color: var(--accent-strong); padding: 2px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <h1>Primary Palette</h1>
+  <p class="sub">Hero colors extracted verbatim from the NI brand guidelines (co-marketing palette + product-UI specs). Green is heroed; black is text-only.</p>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:#03B585"></div><div class="meta"><div class="name">NI Green</div><div class="hex">#03B585</div><div class="role">Primary brand green. Actions, functional accent.</div></div></div>
+    <div class="sw"><div class="chip" style="background:#044123"></div><div class="meta"><div class="name">NI Forest Green</div><div class="hex">#044123</div><div class="role">Dark grounds, headings, highlight boxes.</div></div></div>
+    <div class="sw"><div class="chip" style="background:#CCDCC8"></div><div class="meta"><div class="name">NI Pale Green</div><div class="hex">#CCDCC8</div><div class="role">Soft green section / panel surface.</div></div></div>
+    <div class="sw"><div class="chip" style="background:#F6F6F6;border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">NI Off-White</div><div class="hex">#F6F6F6</div><div class="role">Primary light page surface.</div></div></div>
+    <div class="sw"><div class="chip" style="background:#FFFFFF;border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">White</div><div class="hex">#FFFFFF</div><div class="role">Cards, product-UI ground.</div></div></div>
+    <div class="sw"><div class="chip" style="background:#262626"></div><div class="meta"><div class="name">UI Charcoal</div><div class="hex">#262626</div><div class="role">Product-UI dark ground / strong text.</div></div></div>
+    <div class="sw"><div class="chip" style="background:#000000"></div><div class="meta"><div class="name">Black</div><div class="hex">#000000</div><div class="role"><span class="tag">text only</span> Never a background.</div></div></div>
+    <div class="sw"><div class="chip" style="background:oklch(78% 0.19 158)"></div><div class="meta"><div class="name">Power / Bright Green</div><div class="hex">derived · web only</div><div class="role">High-contrast CTA. Never print CMYK.</div></div></div>
+  </div>
+</body>
+</html>

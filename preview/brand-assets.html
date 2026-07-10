@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Brand Assets</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 40px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 64ch; }
+  h2 { font-family: var(--font-display); font-size: 22px; margin: 36px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap: 20px; }
+  figure { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+    overflow: hidden; }
+  figure .frame { display: grid; place-items: center; padding: 22px; min-height: 130px; }
+  figure.dark .frame { background: var(--ni-forest-green); }
+  figure img { max-width: 100%; max-height: 150px; height: auto; display: block; }
+  figcaption { padding: 10px 14px; border-top: 1px solid var(--divider); font-family: var(--font-mono);
+    font-size: 11px; text-transform: uppercase; color: var(--muted); }
+  .banner img { max-height: 320px; }
+</style>
+</head>
+<body>
+  <h1>Brand Assets</h1>
+  <p class="sub">Real preserved source files loaded from <code>build/</code> and <code>assets/</code> — logos, the Emerson transition lockup, email headers, and product ad banners. Clear space for the NI mark = the front piece of the 'n'; minimum width 12px.</p>
+
+  <h2>Logos &amp; runtime icons (build/)</h2>
+  <div class="grid">
+    <figure><div class="frame"><img src="../build/icon.png" alt="NI logo grid mark" /></div><figcaption>build/icon.png · NI mark on 3×3 grid</figcaption></figure>
+    <figure><div class="frame"><img src="../build/logo.png" alt="NI mark" /></div><figcaption>build/logo.png · NI 'ni' mark</figcaption></figure>
+    <figure><div class="frame"><img src="../build/lockup.png" alt="Emerson + NI lockup" /></div><figcaption>build/lockup.png · Emerson + NI</figcaption></figure>
+  </div>
+
+  <h2>Identity variants (assets/)</h2>
+  <div class="grid">
+    <figure><div class="frame"><img src="../assets/ni-logo-construction.webp" alt="NI logo construction" /></div><figcaption>assets/ni-logo-construction.webp</figcaption></figure>
+    <figure><div class="frame"><img src="../assets/emerson-ni-lockup-large.webp" alt="Emerson NI large lockup" /></div><figcaption>assets/emerson-ni-lockup-large.webp</figcaption></figure>
+    <figure><div class="frame"><img src="../assets/emerson-logo.png" alt="Emerson logo" /></div><figcaption>assets/emerson-logo.png</figcaption></figure>
+  </div>
+
+  <h2>Email headers &amp; product banners (assets/)</h2>
+  <div class="grid">
+    <figure><div class="frame banner"><img src="../assets/email-header-01.png" alt="NI Emerson email header" /></div><figcaption>assets/email-header-01.png</figcaption></figure>
+    <figure><div class="frame banner"><img src="../assets/banner-compactdaq.png" alt="CompactDAQ banner" /></div><figcaption>assets/banner-compactdaq.png</figcaption></figure>
+    <figure><div class="frame banner"><img src="../assets/banner-fielddaq.png" alt="FieldDAQ banner" /></div><figcaption>assets/banner-fielddaq.png</figcaption></figure>
+    <figure><div class="frame banner"><img src="../assets/banner-miodaq.jpg" alt="mioDAQ banner" /></div><figcaption>assets/banner-miodaq.jpg</figcaption></figure>
+    <figure><div class="frame banner"><img src="../assets/labview-performance-1200.png" alt="LabVIEW Performance ad" /></div><figcaption>assets/labview-performance-1200.png</figcaption></figure>
+  </div>
+</body>
+</html>

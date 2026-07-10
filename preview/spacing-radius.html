@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Radius Scale</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 40px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 62ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); gap: 20px; }
+  .box { background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+    height: 120px; display: grid; place-items: end start; padding: 12px; }
+  .lab { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; color: var(--accent-strong); }
+  h2 { font-family: var(--font-display); font-size: 22px; margin: 40px 0 16px; }
+</style>
+</head>
+<body>
+  <h1>Radius Scale</h1>
+  <p class="sub">Product-UI controls and cards use 8–24px. Outer container gets the radius; inner media/screen stays sharp-angled. Radii scale in multiples of 6.</p>
+  <div class="grid">
+    <div class="box" style="border-radius:8px"><span class="lab">sm · 8</span></div>
+    <div class="box" style="border-radius:12px"><span class="lab">md · 12</span></div>
+    <div class="box" style="border-radius:16px"><span class="lab">lg · 16</span></div>
+    <div class="box" style="border-radius:24px"><span class="lab">xl · 24</span></div>
+  </div>
+  <h2>Marketing shape scale (NI.com)</h2>
+  <p class="sub" style="margin-bottom:20px">Large brand shapes: X-Small 24 · Small 160 · Mid 200 · Large 320.</p>
+  <div class="grid">
+    <div class="box" style="border-radius:160px; background:var(--surface-alt)"><span class="lab">S · 160</span></div>
+    <div class="box" style="border-radius:200px; background:var(--surface-alt)"><span class="lab">Mid · 200</span></div>
+    <div class="box" style="border-radius:320px; background:var(--surface-alt)"><span class="lab">L · 320</span></div>
+  </div>
+</body>
+</html>

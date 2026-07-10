@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "digital-twin-poster.html",
+  "entry": "digital-twin-poster.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-07-07T08:32:55.867Z",
+  "updatedAt": "2026-07-07T08:32:55.867Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

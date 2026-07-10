@@ -1,0 +1,181 @@
+/* ============================================================================
+   National Instruments (NI) Design System — colors_and_type.css
+   Reusable design tokens extracted from the NI Brand Guidelines
+   (assets_NI_Brand_Guidelines_Full.md) + uploaded brand assets.
+
+   Import this file into any NI artifact:
+       <link rel="stylesheet" href="colors_and_type.css">
+
+   Primary color + product-UI hex values are verbatim from the guidelines.
+   Values marked "derived" are computed in OKLch from the evidenced greens so
+   the system has working interactive states; replace with brand-exact hex
+   when supplied.
+   ============================================================================ */
+
+/* ---------------------------------------------------------------------------
+   FONTS
+   The NI brand faces are Financier Display (headers/quotes) and Founders
+   Grotesk (body/UI) — licensed Klim foundry fonts. This package binds them
+   from ./fonts/ via the @font-face blocks below. The files currently shipped
+   are Klim TRIAL ("Test") weights, provided for internal review only.
+
+   To install a licensed cut: drop your OTF (or WOFF2) files into ./fonts/
+   using the SAME canonical filenames listed below — the binding is a
+   drop-in replace, no CSS edits needed. If you supply WOFF2 instead of OTF,
+   add a woff2 src line before the otf line (browsers pick the first it can
+   load). Space Mono + Noto Sans + Inter (fallback) load from Google Fonts.
+   --------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ---- Financier Display (headers, display, quotes) ---------------------- */
+@font-face {
+  font-family: 'Financier Display';
+  src: url('./fonts/FinancierDisplay-Regular.otf') format('opentype');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Financier Display';
+  src: url('./fonts/FinancierDisplay-Medium.otf') format('opentype');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Financier Display';
+  src: url('./fonts/FinancierDisplay-Semibold.otf') format('opentype');
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+
+/* ---- Founders Grotesk (body, subheads, UI) ---------------------------- */
+@font-face {
+  font-family: 'Founders Grotesk';
+  src: url('./fonts/FoundersGrotesk-Regular.otf') format('opentype');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Founders Grotesk';
+  src: url('./fonts/FoundersGrotesk-Medium.otf') format('opentype');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Founders Grotesk';
+  src: url('./fonts/FoundersGrotesk-Semibold.otf') format('opentype');
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Founders Grotesk';
+  src: url('./fonts/FoundersGrotesk-Bold.otf') format('opentype');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+:root {
+  /* ---- Primary palette (evidenced hex from guidelines) ------------------ */
+  --ni-green:        #03B585;  /* primary brand green — hero, actions      */
+  --ni-forest-green: #044123;  /* dark green — dark grounds, headings       */
+  --ni-pale-green:   #CCDCC8;  /* soft green surface                        */
+  --ni-off-white:    #F6F6F6;  /* primary light surface                     */
+  --ni-white:        #FFFFFF;
+  --ni-charcoal:     #262626;  /* product-UI dark ground / strong text      */
+  --ni-black:        #000000;  /* TEXT ONLY — never a background            */
+
+  /* ---- Derived / functional (labeled; replace with brand-exact hex) ----- */
+  --ni-power-green:  oklch(78% 0.19 158);      /* web-only high-contrast CTA */
+  --ni-green-hover:  oklch(from #03B585 calc(l - 0.06) c h);
+  --ni-silver:       #C9CCCB;
+  --ni-light-gray:   #E4E7E5;
+  --ni-dark-blue:    #12324B;                  /* never with forest green    */
+
+  /* ---- Semantic roles (bind these in UI) -------------------------------- */
+  --bg:            var(--ni-off-white);
+  --surface:       var(--ni-white);
+  --surface-alt:   var(--ni-pale-green);
+  --surface-dark:  var(--ni-forest-green);
+  --fg:            var(--ni-charcoal);
+  --fg-strong:     var(--ni-black);
+  --muted:         #5B615D;
+  --border:        var(--ni-silver);
+  --divider:       var(--ni-light-gray);
+  --accent:        var(--ni-green);
+  --accent-hover:  var(--ni-green-hover);
+  --accent-strong: var(--ni-forest-green);
+  --cta:           var(--ni-power-green);
+
+  --success:       #178A4F;
+  --danger:        #C0362C;
+  --focus-ring:    var(--ni-green);
+
+  /* ---- Typography ------------------------------------------------------- */
+  --font-display: 'Financier Display', 'Canela', Georgia, 'Times New Roman', serif;
+  --font-body:    'Founders Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'Space Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-quote:   'Noto Sans', -apple-system, system-ui, sans-serif;
+
+  --fs-display: clamp(40px, 6vw, 88px);
+  --fs-h1: 44px;
+  --fs-h2: 32px;
+  --fs-h3: 24px;
+  --fs-body: 17px;
+  --fs-small: 14px;
+  --fs-mono: 13px;
+
+  --lh-tight: 1.08;
+  --lh-body: 1.5;
+  --tracking-display: -0.02em;
+  --tracking-mono: 0.06em;
+
+  /* ---- Spacing (8px base, 3x3 grid logic) ------------------------------- */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px; --sp-9: 96px;
+
+  /* ---- Radius (product-UI + marketing shape scale) ---------------------- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;   /* NI.com X-Small */
+  --radius-marketing-s: 160px;
+  --radius-marketing-m: 200px;
+  --radius-marketing-l: 320px;
+
+  /* ---- Elevation -------------------------------------------------------- */
+  --shadow-sm: 0 1px 2px rgba(4, 65, 35, 0.06);
+  --shadow-md: 0 4px 14px rgba(4, 65, 35, 0.10);
+  --shadow-lg: 0 18px 48px rgba(4, 65, 35, 0.16);
+
+  /* ---- Motion ----------------------------------------------------------- */
+  --ease-brand: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+}
+
+/* ---- Dark theme (Forest Green / Charcoal grounds) ------------------------ */
+[data-theme="dark"] {
+  --bg:          var(--ni-forest-green);
+  --surface:     var(--ni-charcoal);
+  --surface-alt: #0a2b18;
+  --fg:          var(--ni-off-white);
+  --fg-strong:   var(--ni-white);
+  --muted:       #A7B4AC;
+  --border:      #2f4a3a;
+  --divider:     #2f4a3a;
+  --accent:      var(--ni-green);
+  --cta:         var(--ni-power-green);
+}
+
+/* ---- Base helpers (optional, safe to use in previews/kits) --------------- */
+.ni-display { font-family: var(--font-display); font-size: var(--fs-display);
+  line-height: var(--lh-tight); letter-spacing: var(--tracking-display); color: var(--fg-strong); }
+.ni-h2 { font-family: var(--font-display); font-size: var(--fs-h2); line-height: 1.15; }
+.ni-body { font-family: var(--font-body); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--fg); }
+.ni-mono { font-family: var(--font-mono); font-size: var(--fs-mono); letter-spacing: var(--tracking-mono);
+  text-transform: uppercase; font-variant-numeric: tabular-nums; }
+
+.ni-btn { font-family: var(--font-body); font-weight: 600; font-size: var(--fs-small);
+  padding: 12px 22px; border-radius: var(--radius-sm); border: 0; cursor: pointer;
+  min-height: 44px; transition: background var(--dur-fast) var(--ease-brand); }
+.ni-btn--primary { background: var(--accent); color: #fff; }
+.ni-btn--primary:hover { background: var(--accent-hover); }
+.ni-btn--secondary { background: var(--surface); color: var(--accent-strong);
+  border: 1px solid var(--accent-strong); }
+.ni-btn--cta { background: var(--cta); color: var(--ni-forest-green); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

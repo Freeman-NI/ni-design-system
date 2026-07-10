@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Dark Theme Roles</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 40px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; color: var(--fg-strong); }
+  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+  .rows { display: grid; gap: 10px; max-width: 640px; }
+  .row { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 16px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 16px; }
+  .dot { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--border); }
+  .var { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; color: var(--muted); }
+  .demo { margin-top: 36px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+    padding: 28px; max-width: 640px; }
+  .demo h2 { font-family: var(--font-display); margin: 0 0 8px; color: var(--fg-strong); }
+</style>
+</head>
+<body>
+  <h1>Dark Theme — Semantic Roles</h1>
+  <p class="sub">Dark grounds use NI Forest Green or Charcoal (never black). NI Green and Power Green carry the accents.</p>
+  <div class="rows">
+    <div class="row"><div class="dot" style="background:var(--bg)"></div><div>Page (Forest Green)</div><div class="var">--bg</div></div>
+    <div class="row"><div class="dot" style="background:var(--surface)"></div><div>Card (Charcoal)</div><div class="var">--surface</div></div>
+    <div class="row"><div class="dot" style="background:var(--fg)"></div><div>Body text (Off-White)</div><div class="var">--fg</div></div>
+    <div class="row"><div class="dot" style="background:var(--accent)"></div><div>Accent</div><div class="var">--accent</div></div>
+    <div class="row"><div class="dot" style="background:var(--cta)"></div><div>CTA (Power Green)</div><div class="var">--cta</div></div>
+    <div class="row"><div class="dot" style="background:var(--border)"></div><div>Border</div><div class="var">--border</div></div>
+  </div>
+  <div class="demo">
+    <h2>Test. Measure. Connect.</h2>
+    <p class="ni-body">Applied dark surface — Charcoal card on a Forest-Green page. Power Green drives the high-contrast CTA.</p>
+    <button class="ni-btn ni-btn--cta">Explore LabVIEW+</button>
+  </div>
+</body>
+</html>

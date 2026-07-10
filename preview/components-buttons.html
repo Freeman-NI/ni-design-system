@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NI — Buttons</title>
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); padding: 40px; }
+  h1 { font-family: var(--font-display); font-size: 34px; margin: 0 0 6px; }
+  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 62ch; }
+  .set { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; padding: 24px; background: var(--surface);
+    border: 1px solid var(--border); border-radius: var(--radius-lg); margin-bottom: 20px; }
+  .set.dark { background: var(--ni-forest-green); }
+  .label { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; color: var(--muted);
+    width: 100%; margin-bottom: 4px; }
+  .set.dark .label { color: #A7B4AC; }
+  .pill { display:inline-flex; align-items:center; gap:6px; font-family:var(--font-mono); font-size:11px;
+    text-transform:uppercase; padding:4px 10px; border-radius:999px; }
+</style>
+</head>
+<body>
+  <h1>Buttons &amp; States</h1>
+  <p class="sub">Primary green fill for actions, Forest-Green outline for secondary, Power Green for high-contrast CTA (Commercialize level). Min hit target 44px.</p>
+
+  <div class="set">
+    <span class="label">Primary actions (light)</span>
+    <button class="ni-btn ni-btn--primary">Get started</button>
+    <button class="ni-btn ni-btn--secondary">Learn more</button>
+    <button class="ni-btn ni-btn--cta">Buy now</button>
+    <button class="ni-btn ni-btn--primary" disabled style="opacity:.5;cursor:not-allowed">Disabled</button>
+  </div>
+
+  <div class="set dark">
+    <span class="label">On dark ground</span>
+    <button class="ni-btn ni-btn--primary">Explore</button>
+    <button class="ni-btn ni-btn--cta">Request a demo</button>
+  </div>
+
+  <div class="set">
+    <span class="label">Status pills (technical illustration palette)</span>
+    <span class="pill" style="background:color-mix(in srgb, var(--success) 15%, white); color:var(--success)">● Pass</span>
+    <span class="pill" style="background:color-mix(in srgb, var(--danger) 12%, white); color:var(--danger)">● Fail</span>
+    <span class="pill" style="background:var(--surface-alt); color:var(--accent-strong)">● Connected</span>
+  </div>
+</body>
+</html>
